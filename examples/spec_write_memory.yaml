@@ -1,0 +1,7 @@
+[
+  {
+    "op": "write",
+    "src": 31,
+    "address_reg": 23
+  }
+]

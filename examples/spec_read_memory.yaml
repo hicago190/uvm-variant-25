@@ -1,0 +1,7 @@
+[
+  {
+    "op": "read",
+    "address_reg": 9,
+    "dst": 1
+  }
+]
